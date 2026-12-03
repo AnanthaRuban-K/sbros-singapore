@@ -49,7 +49,7 @@ const ServiceITNetworking = () => {
 
                   <div className="image">
                     <img
-                      src="/assets/img/service/Engineer.jpeg"
+                      src="/assets/img/services/Engineer.webp"
                       alt="IT Networking"
                     />
                   </div>
@@ -295,7 +295,7 @@ const ServiceITNetworking = () => {
 
                     <div className="icon">
                       <img
-                        src="/assets/img/icons/service-page-icon1.png"
+                        src="/assets/img/icons/service-page-icon1.webp"
                         alt="ERP Solutions"
                       />
                     </div>
@@ -337,7 +337,7 @@ const ServiceITNetworking = () => {
 
                     <div className="icon">
                       <img
-                        src="/assets/img/icons/service-page-icon2.png"
+                        src="/assets/img/icons/service-page-icon2.webp"
                         alt="Website Development"
                       />
                     </div>

@@ -1,11 +1,14 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+    <!-- Homepage -->
     <url>
         <loc>https://sbrostech.com.sg/</loc>
     </url>
 
+    <!-- Company Pages -->
     <url>
         <loc>https://sbrostech.com.sg/About-us</loc>
     </url>
@@ -14,6 +17,11 @@
         <loc>https://sbrostech.com.sg/Services</loc>
     </url>
 
+    <url>
+        <loc>https://sbrostech.com.sg/contact-us</loc>
+    </url>
+
+    <!-- Service Pages -->
     <url>
         <loc>https://sbrostech.com.sg/ERP-Solutions</loc>
     </url>
@@ -34,6 +42,7 @@
         <loc>https://sbrostech.com.sg/Trading</loc>
     </url>
 
+    <!-- Products and Pricing -->
     <url>
         <loc>https://sbrostech.com.sg/products</loc>
     </url>
@@ -42,12 +51,31 @@
         <loc>https://sbrostech.com.sg/Pricing</loc>
     </url>
 
+    <!-- Projects -->
     <url>
         <loc>https://sbrostech.com.sg/Projects</loc>
     </url>
 
+    <!-- Blog Listing Page -->
     <url>
-        <loc>https://sbrostech.com.sg/contact-us</loc>
+        <loc>https://sbrostech.com.sg/blog</loc>
+    </url>
+
+    <!-- Blog Articles -->
+    <url>
+        <loc>https://sbrostech.com.sg/blog/custom-erp-software-singapore</loc>
+    </url>
+
+    <url>
+        <loc>https://sbrostech.com.sg/blog/custom-vs-ready-made-software</loc>
+    </url>
+
+    <url>
+        <loc>https://sbrostech.com.sg/blog/custom-vs-template-website</loc>
+    </url>
+
+    <url>
+        <loc>https://sbrostech.com.sg/blog/reliable-network-infrastructure</loc>
     </url>
 
 </urlset>

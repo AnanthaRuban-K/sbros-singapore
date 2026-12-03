@@ -12,17 +12,26 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "./assets/main.css";
 
-// Preloader appears once per browser tab in production.
+// Preloader appears once per browser tab in production,
+// except on the business-solution page.
+
 const PRELOADER_KEY = "sbros_preloader_seen";
 
 const shouldShowPreloader = () => {
   try {
-    // Show when ?preloader is added to the URL.
+    // Do not show preloader on business-solution page
+    const currentPath = window.location.pathname.replace(/\/+$/, "");
+
+    if (currentPath === "/business-solution") {
+      return false;
+    }
+
+    // Show when ?preloader is added to the URL
     if (new URLSearchParams(window.location.search).has("preloader")) {
       return true;
     }
 
-    // Show on every development reload.
+    // Show on every development reload
     if (import.meta.env.DEV) {
       return true;
     }

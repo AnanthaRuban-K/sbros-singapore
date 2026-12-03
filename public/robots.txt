@@ -1,7 +1,42 @@
+
+# ==========================================
+# SBROS TECH (S) PTE LTD
+# Website: https://sbrostech.com.sg/
+# Allow Search Engines and AI Crawlers
+# ==========================================
+
 User-agent: *
 Allow: /
 
+# Google Search
+User-agent: Googlebot
+Allow: /
+
+# Bing Search
+User-agent: Bingbot
+Allow: /
+
+# OpenAI
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Google AI
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap
 Sitemap: https://sbrostech.com.sg/sitemap.xml

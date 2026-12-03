@@ -123,7 +123,7 @@ const ContactInfo1 = () => {
                                     >
                                         <div className="sbros-contact-icon">
                                             <img
-                                                src="/assets/img/icons/contact-page-icon1.png"
+                                                src="/assets/img/icons/contact-page-icon1.webp"
                                                 alt="Phone"
                                             />
                                         </div>
@@ -143,7 +143,7 @@ const ContactInfo1 = () => {
                                     >
                                         <div className="sbros-contact-icon">
                                             <img
-                                                src="/assets/img/icons/contact-page-icon2.png"
+                                                src="/assets/img/icons/contact-page-icon2.webp"
                                                 alt="Email"
                                             />
                                         </div>
@@ -167,7 +167,7 @@ const ContactInfo1 = () => {
                                     >
                                         <div className="sbros-contact-icon">
                                             <img
-                                                src="/assets/img/icons/contact-page-icon3.png"
+                                                src="/assets/img/icons/contact-page-icon3.webp"
                                                 alt="Location"
                                             />
                                         </div>

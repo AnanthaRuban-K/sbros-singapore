@@ -29,7 +29,7 @@ const AboutLight = () => {
              <BreadCumb Title="About us"></BreadCumb>
             <About6
                 // image1="/assets/img/about/about1.jpg"
-                image2="/assets/img/about/about11.jpg"
+                image2="/assets/img/about/about11.webp"
                
                 experienceNum="4"
                 experienceTitle="Years Of <br> Experience"

@@ -28,7 +28,7 @@ const About6 = ({
               {/* Main SBROS Image */}
               <div className="about6-image-main">
                 <img
-                  src="/assets/img/about/sbros.jpg"
+                  src="/assets/img/about/sbros.webp"
                   alt="SBROS Tech"
                 />
               </div>

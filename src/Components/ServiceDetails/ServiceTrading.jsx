@@ -49,7 +49,7 @@ const ServiceTrading = () => {
               <div className="trading-image-shape"></div>
 
               <img
-                src="/assets/img/service/trading.jpg"
+                src="/assets/img/services/trading1.webp"
                 alt="IT Trading and Technology Supply"
               />
 
@@ -493,7 +493,7 @@ const ServiceTrading = () => {
 
                   <div className="related-icon">
                     <img
-                      src="/assets/img/icons/service-page-icon1.png"
+                      src="/assets/img/icons/service-page-icon1.webp"
                       alt="IT Networking"
                     />
                   </div>
@@ -526,7 +526,7 @@ const ServiceTrading = () => {
 
                   <div className="related-icon">
                     <img
-                      src="/assets/img/icons/service-page-icon2.png"
+                      src="/assets/img/icons/service-page-icon2.webp"
                       alt="Software Development"
                     />
                   </div>

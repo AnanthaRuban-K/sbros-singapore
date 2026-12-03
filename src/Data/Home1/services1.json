@@ -1,6 +1,6 @@
 [
   {
-    "image": "/assets/img/service/digitalmarketing.png",
+    "image": "/assets/img/services/digitalmarketing.webp",
     "title": "ERP Solutions",
     "desc": "Smart ERP solutions in Singapore that streamline business operations, automate workflows, and improve productivity with an integrated business management system.",   
     "btnText": "Learn More",
@@ -8,7 +8,7 @@
     "addClass": "col-lg-4"
   },
   {
-    "image": "/assets/img/service/software.png",
+    "image": "/assets/img/services/software1.webp",
      "imageWidth": "150px",
     "imageHeight": "90px",
     "title": "Software Development",
@@ -18,7 +18,7 @@
     "addClass": "col-lg-6"
   },
   {
-    "image": "/assets/img/service/website.jpeg",
+    "image": "/assets/img/services/website.webp",
     "title": "Website Development",
     "desc": "Build responsive, SEO-friendly websites in Singapore to strengthen your online presence and support business growth.",   
     "btnText": "Learn More",
@@ -26,7 +26,7 @@
     "addClass": "col-lg-6"
   },
   {
-    "image": "/assets/img/service/network.jpg",
+    "image": "/assets/img/services/network.webp",
     "title": "IT Networking",
     "desc": "Get reliable IT networking solutions in Singapore for secure connectivity, smooth performance and better business communication.",   
     "btnText": "Learn More",
@@ -35,7 +35,7 @@
   },
   
   {
-    "image": "/assets/img/service/trading.png",
+    "image": "/assets/img/services/trading1.webp",
     "title": "Trading",
     "desc": "Access reliable IT trading solutions in Singapore with quality technology products and business-focused services.",   
     "btnText": "Learn More",

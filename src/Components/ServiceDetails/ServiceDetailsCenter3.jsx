@@ -21,7 +21,7 @@ const ServiceDetailsCenter3 = () => {
             category: "Business & IT Solutions",
             description:
                 "A professional business website presenting software development, ERP systems, digital marketing, networking, security and IT consulting services.",
-            image: "/assets/img/service/image.png",
+            image: "/assets/img/services/image.webp",
             url: "https://firstchoicehub.com.sg/",
             tag: "Corporate Website",
         },
@@ -31,7 +31,7 @@ const ServiceDetailsCenter3 = () => {
             category: "E-Commerce Website",
             description:
                 "A fresh food and seafood e-commerce platform designed for product browsing, online shopping and convenient customer ordering.",
-            image: "/assets/img/service/image2.png",
+            image: "/assets/img/services/image2.webp",
             url: "https://ansfreshmeat.com.sg/",
             tag: "E-Commerce",
         },
@@ -41,7 +41,7 @@ const ServiceDetailsCenter3 = () => {
             category: "Construction Website",
             description:
                 "A modern corporate website showcasing construction, earthwork, demolition, commercial projects and engineering services.",
-            image: "/assets/img/service/image3.png",
+            image: "/assets/img/services/image3.webp",
             url: "https://www.sasansg.com/",
             tag: "Corporate Website",
         },
@@ -51,7 +51,7 @@ const ServiceDetailsCenter3 = () => {
             category: "Engineering Website",
             description:
                 "A professional group website presenting engineering, maritime, mechanical, project management and quality assurance services.",
-            image: "/assets/img/service/image4.png",
+            image: "/assets/img/services/image4.webp",
             url: "https://goldseagroups.com/",
             tag: "Business Website",
         },
@@ -111,7 +111,7 @@ const ServiceDetailsCenter3 = () => {
 
                             <div className="website-intro-image">
                                 <img
-                                    src="/assets/img/service/website.jpg"
+                                    src="/assets/img/services/website.webp"
                                     alt="Website Development Services in Singapore"
                                 />
 
@@ -426,7 +426,7 @@ const ServiceDetailsCenter3 = () => {
 
                                     <div className="related-service-icon">
                                         <img
-                                            src="/assets/img/icons/service-page-icon1.png"
+                                            src="/assets/img/icons/service-page-icon1.webp"
                                             alt="Software Development"
                                         />
                                     </div>
@@ -458,7 +458,7 @@ const ServiceDetailsCenter3 = () => {
 
                                     <div className="related-service-icon">
                                         <img
-                                            src="/assets/img/icons/service-page-icon2.png"
+                                            src="/assets/img/icons/service-page-icon2.webp"
                                             alt="IT Networking"
                                         />
                                     </div>

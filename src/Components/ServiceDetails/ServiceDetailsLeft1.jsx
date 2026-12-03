@@ -80,13 +80,13 @@ const relatedServices = [
   {
     title: "Network Solutions",
     to: "/it-networking",
-    icon: "/assets/img/icons/service-page-icon1.png",
+    icon: "/assets/img/icons/service-page-icon1.webp",
     desc: "Strategic IT planning, network infrastructure design, and business process analysis to strengthen your technology foundation.",
   },
   {
     title: "Website Development",
     to: "/website-development",
-    icon: "/assets/img/icons/service-page-icon2.png",
+    icon: "/assets/img/icons/service-page-icon2.webp",
     desc: "Responsive and high-performance websites designed to provide an excellent digital experience across all devices.",
   },
 ];
@@ -221,7 +221,7 @@ const ServiceDetailsLeft1 = () => {
             <article className="service-section">
               <div className="service-main-image">
                 <img
-                  src="/assets/img/service/software.jpg"
+                  src="/assets/img/services/software1.webp"
                   alt="Custom Software Development Services"
                 />
               </div>

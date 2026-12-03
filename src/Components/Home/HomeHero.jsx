@@ -50,7 +50,7 @@ const HomeHero = () => (
       <div className="hm-hero-visual">
         <div className="hm-hero-image">
           <img
-            src="/assets/img/hero/headimg5.png"
+            src="/assets/img/hero/headimg-5.webp"
             alt="One Solution ERP dashboards for HR, finance and sales"
             width="1536"
             height="1024"

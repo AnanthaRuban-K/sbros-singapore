@@ -50,7 +50,7 @@ const projects = [
     id: "01",
     title: "First Choice Hub",
     category: "Corporate Website Development",
-    image: "/assets/img/about/firstchoice.jpg",
+    image: "/assets/img/about/firstchoice.webp",
     description:
       "A professional business website presenting software development, ERP systems, digital marketing, networking, security and IT consulting services.",
     link: "https://firstchoicehub.com.sg/",
@@ -59,7 +59,7 @@ const projects = [
     id: "02",
     title: "ANS Fresh & Frozen",
     category: "E-Commerce Website Development",
-    image: "/assets/img/about/ansfresh.jpg",
+    image: "/assets/img/about/ansfresh.webp",
     description:
       "An e-commerce platform for fresh food and seafood, designed to support product browsing, online shopping and convenient customer ordering.",
     link: "https://ansfreshmeat.com.sg/",
@@ -68,7 +68,7 @@ const projects = [
     id: "03",
     title: "Tuck Lee Ice Pte Ltd",
     category: "Corporate Website Development",
-    image: "/assets/img/about/t2.jpeg",
+    image: "/assets/img/about/t2.webp",
     description:
       "A professional corporate website showcasing Tuck Lee's food-grade ice products, ice solutions, ice sculptures, ice bath services, equipment rental and cold-chain delivery solutions across Singapore.",
     link: "https://tucklee1935.sg/",
@@ -77,7 +77,7 @@ const projects = [
     id: "04",
     title: "Gold Sea Group",
     category: "Business Website Development",
-    image: "/assets/img/about/goldsea.jpg",
+    image: "/assets/img/about/goldsea.webp",
     description:
       "A professional group website presenting engineering, maritime, mechanical, project management and quality assurance services.",
     link: "https://goldseagroups.com/",

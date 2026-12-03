@@ -187,7 +187,7 @@ const ServiceDetailsCenterERP = () => {
                             <div className="erp-intro-image">
 
                                 <img
-                                    src="/assets/img/service/erp.jpg"
+                                    src="/assets/img/services/erp.webp"
                                     alt="ERP Solutions"
                                 />
 

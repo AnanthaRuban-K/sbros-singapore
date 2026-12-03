@@ -37,8 +37,8 @@ const Home = () => {
 
             {/* ================= ABOUT ================= */}
             <About1
-                image1="/assets/img/about/about5.jpg"
-                image2="/assets/img/about/about1img1.jpeg"
+                image1="/assets/img/about/about5.webp"
+                image2="/assets/img/about/about1img1.webp"
                 Title=" Smart IT Solutions to Drive Business Growth in Singapore "
                 content="We help businesses in Singapore streamline operations and improve productivity through reliable IT solutions, custom software development and ERP systems. Our team delivers practical, scalable and business-focused technology solutions tailored to your requirements. 
 

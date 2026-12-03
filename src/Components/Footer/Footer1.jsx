@@ -13,7 +13,7 @@ const Footer1 = () => {
               <div className="footer-logo">
                 <Link to="/">
                   <img
-                    src="/assets/img/logo/sbros-logo1.png"
+                    src="/assets/img/logos/sbros-logo11.webp"
                     alt="SBROS Tech Logo"
                   />
                 </Link>
@@ -31,15 +31,16 @@ const Footer1 = () => {
               {/* SOCIAL MEDIA */}
               <ul className="social-icon">
                 <li>
-  <a
-    href="https://www.linkedin.com/company/sbros-tech-singapore"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="LinkedIn"
-  >
-    <i className="bi bi-linkedin"></i>
-  </a>
-</li>
+                  <a
+                    href="https://www.linkedin.com/company/sbros-tech-singapore"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                  >
+                    <i className="bi bi-linkedin"></i>
+                  </a>
+                </li>
+
                 <li>
                   <a
                     href="https://www.facebook.com/sbrostechsg"
@@ -111,26 +112,22 @@ const Footer1 = () => {
               <h3>Contact Us</h3>
 
               {/* PHONE */}
-              <div className="contact-box">
-                <div className="icon">
-                  <img
-                    src="/assets/img/icons/footer1-icon2.png"
-                    alt="Phone"
-                  />
-                </div>
-                <div className="pera">
-                  <a href="tel:+6590214545">+65 90214545</a>
-                </div>
-              </div>
+              {/* PHONE */}
+<div className="contact-box">
+  <div className="icon">
+    <i className="bi bi-telephone-fill"></i>
+  </div>
 
+  <div className="pera">
+    <a href="tel:+6590214545">+65 90214545</a>
+  </div>
+</div>
               {/* EMAIL */}
               <div className="contact-box">
                 <div className="icon">
-                  <img
-                    src="/assets/img/icons/footer1-icon3.png"
-                    alt="Email"
-                  />
+                  <i className="bi bi-envelope"></i>
                 </div>
+
                 <div className="pera">
                   <a href="mailto:enquiry@sbrostech.com.sg">
                     enquiry@sbrostech.com.sg
@@ -206,21 +203,21 @@ const Footer1 = () => {
           <div className="row align-items-center">
 
             <div className="col-md-5">
-  <div className="coppyright">
-    <p>
-      © 2026{" "}
-      <a
-        href="https://sbrostech.com.sg/"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="copyright-company"
-      >
-        SBROS TECH (S) PTE LTD
-      </a>
-      . All Rights Reserved
-    </p>
-  </div>
-</div>
+              <div className="coppyright">
+                <p>
+                  © 2026{" "}
+                  <a
+                    href="https://sbrostech.com.sg/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="copyright-company"
+                  >
+                    SBROS TECH (S) PTE LTD
+                  </a>
+                  . All Rights Reserved
+                </p>
+              </div>
+            </div>
 
             {/* TERMS / PRIVACY */}
             <div className="col-md-7">

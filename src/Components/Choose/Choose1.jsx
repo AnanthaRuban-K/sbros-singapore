@@ -6,32 +6,32 @@ const solutions = [
   {
     id: "01",
     title: "Human Resource Management",
-    image: "/assets/img/bg/hrm1.png",
+    image: "/assets/img/bg/hrm1.webp",
   },
   {
     id: "02",
     title: "CRM",
-    image: "/assets/img/bg/crm.png",
+    image: "/assets/img/bg/crm.webp",
   },
   {
     id: "03",
     title: "Finance",
-    image: "/assets/img/bg/finance.png",
+    image: "/assets/img/bg/finance.webp",
   },
   {
     id: "04",
     title: "Procurement",
-    image: "/assets/img/bg/procurement.png",
+    image: "/assets/img/bg/procurement.webp",
   },
   {
     id: "05",
     title: "Sales",
-    image: "/assets/img/bg/product.png",
+    image: "/assets/img/bg/product.webp",
   },
   {
     id: "06",
     title: "Recruitment",
-    image: "/assets/img/bg/recruit.png",
+    image: "/assets/img/bg/recruit.webp",
   },
 ];
 

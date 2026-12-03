@@ -9,7 +9,7 @@ export const company = {
 export const posts = [
     {
         slug: "custom-erp-software-singapore",
-        image: "/assets/img/blog/img5.jpg",
+        image: "/assets/img/blog/img5.webp",
         category: "ERP Software",
         day: "25",
         month: "Nov",
@@ -92,7 +92,7 @@ export const posts = [
 
     {
         slug: "custom-vs-ready-made-software",
-        image: "/assets/img/blog/img2.jpg",
+        image: "/assets/img/blog/img2.webp",
         category: "Software Development",
         day: "25",
         month: "Nov",
@@ -175,7 +175,7 @@ export const posts = [
 
     {
         slug: "custom-vs-template-website",
-        image: "/assets/img/blog/img3.jpg",
+        image: "/assets/img/blog/img3.webp",
         category: "Web Development",
         day: "10",
         month: "Feb",
@@ -257,7 +257,7 @@ export const posts = [
 
     {
         slug: "reliable-network-infrastructure",
-        image: "/assets/img/blog/img4.jpg",
+        image: "/assets/img/blog/img4.webp",
         category: "IT Networking",
         day: "25",
         month: "Nov",

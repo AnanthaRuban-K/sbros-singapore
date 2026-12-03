@@ -176,7 +176,7 @@ export default function LandingPage() {
             aria-label="SBros Tech home"
           >
             <img
-              src="/assets/img/logo/sbros-logo1.png"
+              src="/assets/img/logos/sbros-logo11.webp"
               alt="SBros Tech (S) Pte Ltd"
             />
           </a>
@@ -227,7 +227,7 @@ export default function LandingPage() {
 
           <div className="hero-visual">
             <img
-              src="/assets/img/hero/headimg5.png"
+              src="/assets/img/hero/headimg-5.webp"
               alt="ERP software dashboard for business"
               className="hero-img"
             />
@@ -296,7 +296,7 @@ export default function LandingPage() {
 
           <div className="contact-details">
             <img
-              src="/assets/img/logo/sbros-logo1.png"
+              src="/assets/img/logos/sbros-logo11.webp"
               alt="SBros Tech"
               className="logo logo-white-card"
             />

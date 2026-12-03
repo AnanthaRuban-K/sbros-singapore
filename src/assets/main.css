@@ -16,6 +16,7 @@ Location:
 ::::::::::::::::::::::::::
 */
 @import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+
 /*
  ::::::::::::::::::::::::::
   ANIMATION AREA CSS
@@ -1760,7 +1761,14 @@ body.body {
 .width100 img {
   width: 100%;
 }
+/* Footer contact icons hover */
+.footer1 .contact-box .icon i {
+    transition: color 0.3s ease;
+}
 
+.footer1 .contact-box:hover .icon i {
+    color: #ffffff !important;
+}
 /*
  ::::::::::::::::::::::::::
   fonts area css

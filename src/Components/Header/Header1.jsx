@@ -38,7 +38,7 @@ export default function Header1({ variant }) {
 
               <div className="cs_main_header_left">
                 <Link className="cs_site_branding" to="/">
-                  <img src="/assets/img/logo/sbros-logo1.png" alt="Logo" />
+                  <img src="/assets/img/logos/sbros-logo11.webp" alt="Logo" />
                 </Link>
               </div>
 
