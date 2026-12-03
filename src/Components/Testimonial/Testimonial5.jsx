@@ -251,7 +251,7 @@ function Testimonial5() {
           content="Explore the projects developed by SBros Tech for businesses across different industries. Our portfolio showcases corporate websites, business websites and e-commerce platforms."
         />
 
-        <link rel="canonical" href="https://sbrostech.com.sg/Projects" />
+        <link rel="canonical" href="https://sbrostech.com.sg/projects" />
       </Helmet>
 
       <main className="sb-projects-page">

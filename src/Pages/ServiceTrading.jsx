@@ -16,7 +16,7 @@ const ServiceDetailsLeftDark = () => {
       </Helmet>
       <link
           rel="canonical"
-          href="https://sbrostech.com.sg/Trading"
+          href="https://sbrostech.com.sg/trading"
         />
         <div>
            <BreadCumb

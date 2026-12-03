@@ -18,7 +18,7 @@ const ServiceDetailsCenter = () => {
       </Helmet>
       <link
           rel="canonical"
-          href="https://sbrostech.com.sg/Website-Development"
+          href="https://sbrostech.com.sg/website-development"
         />
         <div>
             <BreadCumb

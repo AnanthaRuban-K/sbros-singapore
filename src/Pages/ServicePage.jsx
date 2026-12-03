@@ -21,7 +21,7 @@ const ServicePage = () => {
       </Helmet>
       <link
           rel="canonical"
-          href="https://sbrostech.com.sg/Services/"
+          href="https://sbrostech.com.sg/services"
         />
         <div className="service-page">
             <BreadCumb Title="Our Services"></BreadCumb>

@@ -18,7 +18,7 @@ const ServiceDetailsRight = () => {
       </Helmet>
       <link
           rel="canonical"
-          href="https://sbrostech.com.sg/ERP-Solutions"
+          href="https://sbrostech.com.sg/erp-solutions"
         />
         <div>
  <BreadCumb

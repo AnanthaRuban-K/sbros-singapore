@@ -22,7 +22,7 @@ const AboutLight = () => {
       </Helmet>
       <link
           rel="canonical"
-          href="https://sbrostech.com.sg/About-us"
+          href="https://sbrostech.com.sg/about-us"
         />
         <div>
           
