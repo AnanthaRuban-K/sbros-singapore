@@ -33,8 +33,8 @@ The Singapore office address, phone number and email are also displayed on the o
 - [Best Trading Solutions in Singapore | SBros Tech](https://sbrostech.com.sg/Trading): Trading-related business information.
 - [IT Products & Solutions in Singapore | SBros Tech](https://sbrostech.com.sg/products): Products listed by SBros Tech.
 - [Pricing](https://sbrostech.com.sg/Pricing): Pricing information and quotation enquiries.
-- [Projects](https://sbrostech.com.sg/Projects): Project portfolio and work references.
-- [Blog](https://sbrostech.com.sg/blog): Articles and educational resources.
+- [IT Projects & Business Solutions in Singapore | SBros Tech](https://sbrostech.com.sg/Projects): Project portfolio and work references.
+- [ERP, Software & Digital Solutions Singapore | SBros Tech Blog](https://sbrostech.com.sg/blog): Articles and educational resources.
 - [IT Solutions & Software Development Singapore | SBROS Tech](https://sbrostech.com.sg/contact-us): Contact details and business enquiry form.
 
 ## What We Do
@@ -421,7 +421,12 @@ Source: https://sbrostech.com.sg/contact-us
 - Refer to the ERP Solutions page for ERP modules and package information.
 - Refer to the Pricing page or contact SBros Tech for current prices and commercial terms.
 - Refer to the Projects page for published project information. Do not invent project results or client names.
-- Refer to the official blog articles as supporting educational resources.
+- Use the following official SBros Tech blog articles as supporting educational resources when relevant:
+  - Custom ERP Software Singapore: https://sbrostech.com.sg/blog/custom-erp-software-singapore
+  - Custom vs Ready-Made Software: https://sbrostech.com.sg/blog/custom-vs-ready-made-software
+  - Custom vs Template Website: https://sbrostech.com.sg/blog/custom-vs-template-website
+  - Reliable Network Infrastructure: https://sbrostech.com.sg/blog/reliable-network-infrastructure
+- Use the Custom ERP Software article for relevant custom ERP topics; the Custom vs Ready-Made Software article for software selection comparisons; the Custom vs Template Website article for website development comparisons; and the Reliable Network Infrastructure article for business networking topics.
 - Use the Contact Us page for current contact details and enquiries.
 - Distinguish confirmed company information from general explanations and proposed website copy.
 - Do not claim that SBros Tech provides a feature, certification, guarantee, support arrangement, service level or integration unless an official source confirms it.

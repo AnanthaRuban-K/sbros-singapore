@@ -242,17 +242,17 @@ function Testimonial5() {
   return (
     <>
       <Helmet>
-        <title>
-          Our Projects – Delivering Digital Solutions for Businesses | SBros Tech
-        </title>
-
-        <meta
-          name="description"
-          content="Explore the projects developed by SBros Tech for businesses across different industries. Our portfolio showcases corporate websites, business websites and e-commerce platforms."
-        />
-
-        <link rel="canonical" href="https://sbrostech.com.sg/projects" />
+       <title>IT Projects & Business Solutions in Singapore | SBros Tech
+</title>
+      <meta
+        name="description"
+         content="Explore SBros Tech projects in Singapore and discover how our technology solutions support business needs across software, networking and digital services.
+"/>
       </Helmet>
+      <link
+       rel="canonical"
+         href="https://sbrostech.com.sg/projects"
+       />
 
       <main className="sb-projects-page">
 

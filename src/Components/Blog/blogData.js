@@ -9,6 +9,12 @@ export const company = {
 export const posts = [
     {
         slug: "custom-erp-software-singapore",
+        metaTitle: "Custom ERP Software Solutions in Singapore | SBros Tech Blog",
+        metaDescription:
+            "Explore how custom ERP software helps Singapore businesses manage operations, connect departments, improve workflows and support business growth.",
+        canonical:
+            "https://sbrostech.com/blog/custom-erp-software-singapore",
+
         image: "/assets/img/blog/img5.webp",
         category: "ERP Software",
         day: "25",
@@ -92,6 +98,12 @@ export const posts = [
 
     {
         slug: "custom-vs-ready-made-software",
+        metaTitle: "Custom vs Ready-Made Software in Singapore | SBros Tech Blog",
+        metaDescription:
+            "Compare custom software development and ready-made software, including flexibility, cost, business needs and long-term growth.",
+        canonical:
+            "https://sbrostech.com/blog/custom-vs-ready-made-software",
+
         image: "/assets/img/blog/img2.webp",
         category: "Software Development",
         day: "25",
@@ -175,6 +187,12 @@ export const posts = [
 
     {
         slug: "custom-vs-template-website",
+        metaTitle: "Custom vs Template Website Design in Singapore | SBros Tech Blog",
+        metaDescription:
+            "Compare custom and template websites by design, cost, performance and flexibility to choose the right option for your business.",
+        canonical:
+            "https://sbrostech.com/blog/custom-vs-template-website",
+
         image: "/assets/img/blog/img3.webp",
         category: "Web Development",
         day: "10",
@@ -257,6 +275,12 @@ export const posts = [
 
     {
         slug: "reliable-network-infrastructure",
+        metaTitle: "Reliable Business Network Infrastructure in Singapore | SBROS Tech",
+        metaDescription:
+            "Learn how reliable network infrastructure, security, installation and IT support help growing businesses reduce downtime and stay connected.",
+        canonical:
+            "https://sbrostech.com/blog/reliable-network-infrastructure",
+
         image: "/assets/img/blog/img4.webp",
         category: "IT Networking",
         day: "25",
@@ -327,15 +351,24 @@ export const posts = [
         cta: "Planning to upgrade your office network in Singapore? Contact SBROS TECH (S) PTE LTD to learn more about its IT networking services and discuss your business connectivity requirements.",
     },
 ];
+
 // ---- helpers shared by the list and details pages ----
 const palette = ["#0b3bd1", "#7c3aed", "#0891b2", "#ea580c", "#16a34a"];
+
 export const categories = [...new Set(posts.map((p) => p.category))];
-export const toneOf = (category) => palette[categories.indexOf(category) % palette.length];
+
+export const toneOf = (category) =>
+    palette[categories.indexOf(category) % palette.length];
 
 // reading time from the real article text (about 200 words a minute)
 export const readMinutes = (post) => {
-    const words = [post.title, ...post.intro, ...post.sections.flatMap((x) => [x.title, ...x.paragraphs])]
+    const words = [
+        post.title,
+        ...post.intro,
+        ...post.sections.flatMap((x) => [x.title, ...x.paragraphs]),
+    ]
         .join(" ")
         .split(/\s+/).length;
+
     return Math.max(1, Math.round(words / 200));
 };
