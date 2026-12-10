@@ -73,6 +73,18 @@ const Footer1 = () => {
                     <i className="bi bi-youtube"></i>
                   </a>
                 </li>
+                
+<li>
+  <a
+    href="https://x.com/SBrostech_sg"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="X (Twitter)"
+  >
+    <i className="bi bi-twitter-x"></i>
+  </a>
+</li>
+
               </ul>
             </div>
           </div>
